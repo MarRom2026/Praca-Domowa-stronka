@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martyna Romanowska</title>
+<meta name="claude:search" content="Strona-wizytówka Martyny Romanowskiej po polsku. Opisuje tworzenie stron internetowych, botów i aplikacji, sposób współpracy i kontakt.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<style>
+/* uklad: powitanie, trzy uslugi, trzy kroki, kontakt */
+:root{--bg:#f4f5fb;--card:#ffffff;--ink:#171a35;--muted:#555a78;--accent:#3d3ad6;--pop:#ffd45c;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11132a;--card:#1b1e3d;--ink:#eef0ff;--muted:#b4b8d8;--accent:#a5a3ff;--pop:#8a6a00;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11132a;--card:#1b1e3d;--ink:#eef0ff;--muted:#b4b8d8;--accent:#a5a3ff;--pop:#8a6a00;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.1rem/1.6 var(--body)}
+main{max-width:960px;margin:0 auto;padding:0 20px}
+section,header{padding:64px 0}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 16px;text-wrap:balance}
+h1{font-size:clamp(2.4rem,8vw,4.5rem)}
+h2{font-size:2rem}
+h3{font-size:1.35rem}
+p{margin:0;max-width:60ch;color:var(--muted)}
+mark{background:linear-gradient(transparent 62%,var(--pop) 62%);color:inherit}
+.btn{display:inline-block;margin-top:28px;padding:14px 26px;border-radius:999px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border-radius:16px;padding:28px}
+ol{list-style:none;padding:0;margin:0;counter-reset:k}
+li{counter-increment:k;display:grid;grid-template-columns:48px 1fr;gap:4px 12px;padding:18px 0;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+li::before{content:counter(k);grid-row:span 2;font:700 2rem/1 var(--display);color:var(--accent)}
+li strong{font-weight:600}
+footer{padding:32px 0;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Cześć, jestem <mark>Martyna Romanowska</mark></h1>
+    <p>Robię strony internetowe, buduję boty i aplikacje. Opowiedz mi, czego potrzebujesz, a zamienię to w działające narzędzie dla Twojej firmy.</p>
+    <a class="btn" href="#kontakt">Napisz do mnie</a>
+  </header>
+
+  <section aria-labelledby="uslugi">
+    <h2 id="uslugi">Co mogę dla Ciebie zrobić</h2>
+    <div class="grid">
+      <div class="card"><h3>Strony internetowe</h3><p>Przejrzysta strona, która mówi, czym się zajmujesz, i dobrze wygląda na telefonie.</p></div>
+      <div class="card"><h3>Boty</h3><p>Pomocnik, który odpowiada na powtarzające się pytania klientów i oszczędza Twój czas.</p></div>
+      <div class="card"><h3>Aplikacje</h3><p>Proste narzędzie pod Twoją pracę, np. do zapisów, zamówień albo listy klientów.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="jak">
+    <h2 id="jak">Jak pracujemy</h2>
+    <ol>
+      <li><strong>Rozmawiamy</strong><p>Mówisz zwykłymi słowami, czego potrzebujesz.</p></li>
+      <li><strong>Pokazuję pierwszą wersję</strong><p>Oglądasz i mówisz, co zmienić.</p></li>
+      <li><strong>Oddaję gotowy projekt</strong><p>Dostajesz działającą stronę, bota lub aplikację.</p></li>
+    </ol>
+  </section>
+
+  <section id="kontakt" aria-labelledby="k">
+    <h2 id="k">Kontakt</h2>
+    <p>Napisz, czym zajmuje się Twoja firma i co chcesz usprawnić.</p>
+    <p><strong>E-mail:</strong> wkrótce</p>
+  </section>
+
+  <footer>Martyna Romanowska · strony, boty, aplikacje</footer>
+</main>
+</body>
+</html>
