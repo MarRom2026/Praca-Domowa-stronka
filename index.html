@@ -1,73 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Martyna Romanowska</title>
-<meta name="claude:search" content="Strona-wizytówka Martyny Romanowskiej po polsku. Opisuje tworzenie stron internetowych, botów i aplikacji, sposób współpracy i kontakt.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;600&display=swap">
-<style>
-/* uklad: powitanie, trzy uslugi, trzy kroki, kontakt */
-:root{--bg:#f4f5fb;--card:#ffffff;--ink:#171a35;--muted:#555a78;--accent:#3d3ad6;--pop:#ffd45c;
---display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11132a;--card:#1b1e3d;--ink:#eef0ff;--muted:#b4b8d8;--accent:#a5a3ff;--pop:#8a6a00;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#11132a;--card:#1b1e3d;--ink:#eef0ff;--muted:#b4b8d8;--accent:#a5a3ff;--pop:#8a6a00;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.1rem/1.6 var(--body)}
-main{max-width:960px;margin:0 auto;padding:0 20px}
-section,header{padding:64px 0}
-h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 16px;text-wrap:balance}
-h1{font-size:clamp(2.4rem,8vw,4.5rem)}
-h2{font-size:2rem}
-h3{font-size:1.35rem}
-p{margin:0;max-width:60ch;color:var(--muted)}
-mark{background:linear-gradient(transparent 62%,var(--pop) 62%);color:inherit}
-.btn{display:inline-block;margin-top:28px;padding:14px 26px;border-radius:999px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none}
-a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--card);border-radius:16px;padding:28px}
-ol{list-style:none;padding:0;margin:0;counter-reset:k}
-li{counter-increment:k;display:grid;grid-template-columns:48px 1fr;gap:4px 12px;padding:18px 0;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
-li::before{content:counter(k);grid-row:span 2;font:700 2rem/1 var(--display);color:var(--accent)}
-li strong{font-weight:600}
-footer{padding:32px 0;color:var(--muted);font-size:.95rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<title>DR Usługi – Serwis turbin wiatrowych | Dominik Romanowski</title>
+<meta name="description" content="Serwis turbin wiatrowych – przeglądy okresowe, diagnostyka awarii, mechanika, hydraulika, elektryka i inspekcje łopat. DR Usługi Dominik Romanowski.">
+<meta property="og:title" content="DR Usługi – Serwis turbin wiatrowych">
+<meta property="og:description" content="Przeglądy, diagnostyka i naprawy turbin wiatrowych. Konkretnie, terminowo, z pełnym raportem.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "DR Usługi Dominik Romanowski",
+  "description": "Serwis turbin wiatrowych",
+  "taxID": "6731911972",
+  "areaServed": "PL",
+  "telephone": "+48000000000",
+  "email": "kontakt@example.com"
+}
+</script>
 </head>
 <body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="#start" class="brand">
+      <span class="brand__mark">DR</span>
+      <span class="brand__name">DR Usługi</span>
+    </a>
+    <nav aria-label="Menu główne" class="nav">
+      <a href="#uslugi">Usługi</a>
+      <a href="#proces">Jak pracuję</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt" class="nav__cta">Zgłoś serwis</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <header>
-    <h1>Cześć, jestem <mark>Martyna Romanowska</mark></h1>
-    <p>Robię strony internetowe, buduję boty i aplikacje. Opowiedz mi, czego potrzebujesz, a zamienię to w działające narzędzie dla Twojej firmy.</p>
-    <a class="btn" href="#kontakt">Napisz do mnie</a>
-  </header>
-
-  <section aria-labelledby="uslugi">
-    <h2 id="uslugi">Co mogę dla Ciebie zrobić</h2>
-    <div class="grid">
-      <div class="card"><h3>Strony internetowe</h3><p>Przejrzysta strona, która mówi, czym się zajmujesz, i dobrze wygląda na telefonie.</p></div>
-      <div class="card"><h3>Boty</h3><p>Pomocnik, który odpowiada na powtarzające się pytania klientów i oszczędza Twój czas.</p></div>
-      <div class="card"><h3>Aplikacje</h3><p>Proste narzędzie pod Twoją pracę, np. do zapisów, zamówień albo listy klientów.</p></div>
+<!-- HERO: zdjęcie tła ustawiane w css/style.css (.hero) – plik images/hero.jpg -->
+<section id="start" class="hero">
+  <div class="container hero__inner">
+    <div class="hero__card">
+      <span class="eyebrow eyebrow--lime">Serwis turbin wiatrowych</span>
+      <h1>Twoja turbina pracuje.<br>Ja dbam, żeby tak zostało.</h1>
+      <p class="hero__lead">Dominik Romanowski – przeglądy okresowe, diagnostyka awarii i naprawy turbin wiatrowych. Konkretnie, terminowo, z pełnym raportem po każdej wizycie.</p>
+      <div class="hero__actions">
+        <a href="#kontakt" class="btn btn--lime">Zgłoś awarię lub przegląd</a>
+        <a href="#uslugi" class="btn btn--ghost">Zobacz zakres usług</a>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section aria-labelledby="jak">
-    <h2 id="jak">Jak pracujemy</h2>
-    <ol>
-      <li><strong>Rozmawiamy</strong><p>Mówisz zwykłymi słowami, czego potrzebujesz.</p></li>
-      <li><strong>Pokazuję pierwszą wersję</strong><p>Oglądasz i mówisz, co zmienić.</p></li>
-      <li><strong>Oddaję gotowy projekt</strong><p>Dostajesz działającą stronę, bota lub aplikację.</p></li>
+<section id="uslugi" class="section container">
+  <div class="section__head">
+    <span class="eyebrow">Zakres usług</span>
+    <h2>Od przeglądu po naprawę – w jednym miejscu</h2>
+    <p>Wybierz usługę, żeby zobaczyć, co obejmuje.</p>
+  </div>
+  <div class="services">
+    <div role="tablist" aria-label="Usługi" class="services__tabs" id="serviceTabs"></div>
+    <div role="tabpanel" class="services__panel" id="servicePanel" aria-live="polite">
+      <span class="services__num" id="svcNum" aria-hidden="true">01</span>
+      <h3 id="svcTitle"></h3>
+      <p id="svcText"></p>
+      <ul class="checklist" id="svcPoints"></ul>
+      <a href="#kontakt" class="btn btn--dark" id="svcOrder">Zamów tę usługę</a>
+    </div>
+  </div>
+</section>
+
+<section id="proces" class="section--tinted">
+  <div class="section container">
+    <div class="section__head">
+      <span class="eyebrow">Jak pracuję</span>
+      <h2>Cztery kroki do sprawnej turbiny</h2>
+    </div>
+    <ol class="steps">
+      <li class="step"><span class="step__n">1</span><h3>Zgłoszenie</h3><p>Telefon lub formularz – opisujesz problem, model turbiny i lokalizację.</p></li>
+      <li class="step"><span class="step__n">2</span><h3>Diagnoza</h3><p>Analiza błędów sterownika i oględziny na miejscu. Ustalamy zakres i termin.</p></li>
+      <li class="step"><span class="step__n">3</span><h3>Serwis</h3><p>Naprawa lub przegląd zgodnie z dokumentacją producenta i zasadami BHP.</p></li>
+      <li class="step"><span class="step__n">4</span><h3>Raport</h3><p>Protokół z wykonanych prac, zdjęcia i zalecenia na kolejne miesiące.</p></li>
     </ol>
-  </section>
+  </div>
+</section>
 
-  <section id="kontakt" aria-labelledby="k">
-    <h2 id="k">Kontakt</h2>
-    <p>Napisz, czym zajmuje się Twoja firma i co chcesz usprawnić.</p>
-    <p><strong>E-mail:</strong> wkrótce</p>
-  </section>
+<section id="faq" class="section container container--narrow">
+  <h2>Najczęstsze pytania</h2>
+  <div class="faq" id="faqList">
+    <div class="faq__item">
+      <button class="faq__q" aria-expanded="true">Czy otrzymam fakturę i raport z prac?<span aria-hidden="true">−</span></button>
+      <div class="faq__a">Tak. Każda usługa kończy się protokołem z wykonanych prac oraz fakturą VAT.</div>
+    </div>
+  </div>
+</section>
 
-  <footer>Martyna Romanowska · strony, boty, aplikacje</footer>
+<section id="kontakt" class="contact">
+  <div class="container contact__inner">
+    <div class="contact__info">
+      <span class="eyebrow eyebrow--lime">Kontakt</span>
+      <h2>Turbina stoi? Zgłoś to.</h2>
+      <p>Opisz problem w formularzu obok. Odpowiadam na zgłoszenia najszybciej, jak to możliwe. Podaj numer telefonu, żebym mógł oddzwonić.</p>
+      <div class="company">
+        <strong>DR Usługi Dominik Romanowski</strong>
+        <span>NIP: 6731911972</span>
+        <span>Telefon (przykładowy): <a href="tel:+48000000000">+48 000 000 000</a></span>
+        <span>E-mail (przykładowy): <a href="mailto:kontakt@example.com">kontakt@example.com</a></span>
+        <span>Adres (przykładowy): ul. Przykładowa 0, 00-000 Miejscowość</span>
+      </div>
+    </div>
+
+    <div class="contact__box">
+      <!-- FORMULARZ: obsługuje Netlify Forms (zgłoszenia widać w panelu Netlify) -->
+      <form id="contactForm" name="zgloszenie" action="/" method="POST" data-netlify="true" data-netlify-honeypot="_gotcha" novalidate>
+        <input type="hidden" name="form-name" value="zgloszenie">
+        <h3>Formularz zgłoszenia</h3>
+        <fieldset>
+          <legend>Rodzaj zgłoszenia</legend>
+          <div class="chips" id="kindChips">
+            <button type="button" class="chip is-on" aria-pressed="true" data-kind="Awaria">Awaria</button>
+            <button type="button" class="chip" aria-pressed="false" data-kind="Przegląd">Przegląd</button>
+            <button type="button" class="chip" aria-pressed="false" data-kind="Inne">Inne</button>
+          </div>
+          <input type="hidden" name="rodzaj" id="kindInput" value="Awaria">
+        </fieldset>
+        <div class="grid2">
+          <label>Imię i nazwisko / firma<input required type="text" name="nazwa" autocomplete="name"></label>
+          <label>Telefon<input required type="tel" name="telefon" autocomplete="tel"></label>
+        </div>
+        <div class="grid2">
+          <label>E-mail (opcjonalnie)<input type="email" name="email" autocomplete="email"></label>
+          <label>Lokalizacja<input type="text" name="lokalizacja" placeholder="miejscowość"></label>
+        </div>
+        <label>Model turbiny<input type="text" name="model" placeholder="np. producent i typ"></label>
+        <label>Opis problemu<textarea name="opis" rows="4"></textarea></label>
+        <!-- pole-pułapka na boty, ma zostać puste -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent"><input type="checkbox" name="zgoda" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu obsługi zgłoszenia. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
+        <p class="form__error" id="formError" role="alert" hidden></p>
+        <button type="submit" class="btn btn--submit" id="submitBtn">Wyślij zgłoszenie</button>
+      </form>
+
+      <div class="thanks" id="thanks" hidden>
+        <span class="thanks__icon"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B1B24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
+        <h3>Dziękuję za zgłoszenie!</h3>
+        <p>Skontaktuję się z Tobą wkrótce, żeby ustalić szczegóły.</p>
+        <button type="button" class="btn btn--outline" id="againBtn">Wyślij kolejne zgłoszenie</button>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year">2026</span> DR Usługi Dominik Romanowski · NIP 6731911972</span>
+    <span><a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
